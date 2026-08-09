@@ -296,9 +296,23 @@ body .experience-results span {
     font-size: 18px;
   }
 
+  .nav-links {
+    min-width: 0;
+    flex: 1;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: none;
+  }
+
+  .nav-links::-webkit-scrollbar {
+    display: none;
+  }
+
   .nav-links a {
+    flex: 0 0 auto;
     padding: 7px 7px;
     font-size: 11px;
+    white-space: nowrap;
   }
 
   .hero {
@@ -306,7 +320,15 @@ body .experience-results span {
   }
 
   .hero-stage {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr);
     gap: 17px;
+  }
+
+  .hero-card,
+  .skill-column-left,
+  .skill-column-right {
+    width: 100%;
   }
 
   .hero-card {
